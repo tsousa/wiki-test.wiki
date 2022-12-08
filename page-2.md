@@ -1,1 +1,1 @@
-[asda](page1)
+[asda](page-1)
